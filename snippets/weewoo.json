@@ -1,0 +1,65 @@
+{
+    "Main Function": {
+      "prefix": "main",
+      "body": [
+        "woowoo main() {",
+        "\t$1",
+        "\tweewoowee 0",
+        "}"
+      ],
+      "description": "Main function entry point"
+    },
+    "Variable Declaration": {
+      "prefix": "wee",
+      "body": "wee ${1:variable} = ${2:value}",
+      "description": "Declare a variable"
+    },
+    "Print Statement": {
+      "prefix": "woo",
+      "body": "woo ${1:expression}",
+      "description": "Print to output"
+    },
+    "If Statement": {
+      "prefix": "weewoo",
+      "body": [
+        "weewoo (${1:condition}) {",
+        "\t${2:// code}",
+        "}"
+      ],
+      "description": "If statement"
+    },
+    "If-Else Statement": {
+      "prefix": "ifelse",
+      "body": [
+        "weewoo (${1:condition}) {",
+        "\t${2:// if code}",
+        "} woowee {",
+        "\t${3:// else code}",
+        "}"
+      ],
+      "description": "If-else statement"
+    },
+    "Function Definition": {
+      "prefix": "woowoo",
+      "body": [
+        "woowoo ${1:function_name}(${2:parameters}) {",
+        "\t${3:// code}",
+        "}"
+      ],
+      "description": "Define a function"
+    },
+    "Return Statement": {
+      "prefix": "weewoowee",
+      "body": "weewoowee ${1:value}",
+      "description": "Return from function"
+    },
+    "While Loop": {
+      "prefix": "weewee",
+      "body": [
+        "weewee (${1:condition}) {",
+        "\t${2:// code}",
+        "}"
+      ],
+      "description": "While loop"
+    }
+  }
